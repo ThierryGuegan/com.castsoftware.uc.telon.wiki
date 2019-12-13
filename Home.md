@@ -2,14 +2,16 @@ Welcome to the com.castsoftware.uc.telon wiki!
 
 
 # CA Telon support
-Mathieu Roger edited this page on 9 Oct 2017 · 4 revisions
-Description
+
+
+## Description
 
 This extension excludes COBOL quality rules violations that are part of TELON generated code.
 In what situation should you install this extension?
 
 When you have CA-Telon cobol code.
-CAST AIP compatibility
+
+# CAST AIP compatibility
 
 All from 7.3.4
 What results can you expect?
