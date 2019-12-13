@@ -37,7 +37,6 @@ Only COBOL quality rule violation that is part of a non generated code block wil
 
 
 The following list of quality rules are concerned:
-
 * Avoid using HANDLE CONDITION
 * Avoid using IGNORE CONDITION
 * Avoid using HANDLE ABEND
